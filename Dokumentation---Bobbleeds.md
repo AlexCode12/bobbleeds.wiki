@@ -7,5 +7,5 @@
 ## Detta kunde implementeras om mer tid fanns
 
 * Back-end support i formuläret 
-* Bättre bilder, inte minst en målad gubbe
+* Bättre bilder, inte minst en målad figur
 * Möjligtvis en ny logotyp
